@@ -1,0 +1,27 @@
+{
+    "name": "ctvodejs",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "bin": {
+        "ctvodejs": "./dist/index.js"
+    },
+    "scripts": {
+        "build": "tsc --project tsconfig.build.json",
+        "start": "node dist/index.js",
+        "test": "vitest run",
+        "typecheck": "tsc --project tsconfig.json"
+    },
+    "dependencies": {
+        "@ctvodejs/config": "workspace:*",
+        "@ctvodejs/core": "workspace:*",
+        "@ctvodejs/exec": "workspace:*",
+        "@ctvodejs/exec-events": "workspace:*",
+        "@ctvodejs/llm": "workspace:*",
+        "@ctvodejs/mcp": "workspace:*",
+        "@ctvodejs/safety": "workspace:*",
+        "@ctvodejs/session-store": "workspace:*",
+        "@ctvodejs/skills": "workspace:*",
+        "@ctvodejs/tools": "workspace:*"
+    }
+}

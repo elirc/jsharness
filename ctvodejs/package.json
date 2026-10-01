@@ -1,0 +1,23 @@
+{
+    "name": "ctvodejs-workspace",
+    "private": true,
+    "packageManager": "pnpm@9.12.3",
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "scripts": {
+        "build": "pnpm --recursive build",
+        "check": "pnpm format:check && pnpm lint && pnpm build && pnpm typecheck && pnpm test",
+        "format": "biome format --write .",
+        "format:check": "biome format .",
+        "lint": "biome lint .",
+        "test": "pnpm --recursive test",
+        "typecheck": "pnpm --recursive typecheck"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.0.0",
+        "@types/node": "^22.0.0",
+        "typescript": "^5.8.0",
+        "vitest": "^3.2.0"
+    }
+}
